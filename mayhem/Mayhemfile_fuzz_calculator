@@ -1,0 +1,9 @@
+project: savantenvs/primesieve
+target: fuzz_calculator
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_calculator/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_calculator
+    libfuzzer: true
+    timeout: 30

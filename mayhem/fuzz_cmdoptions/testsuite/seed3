@@ -1,0 +1,4 @@
+-n
+1e6
+--threads=4
+--size=256
